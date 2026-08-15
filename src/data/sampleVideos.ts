@@ -1,0 +1,48 @@
+import { SampleVideo } from '../types';
+
+export const SAMPLE_VIDEOS: SampleVideo[] = [
+  {
+    id: 'cyber-runner',
+    title: 'Cinematic Runner in Motion',
+    category: 'Human / Action',
+    duration: '4.5s',
+    fps: 30,
+    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+    thumbnail: 'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&q=80',
+    description: 'Dynamic character movement ideal for tracking sports action, clothing, and limbs.',
+    initialPrompt: 'Person athlete running forward',
+  },
+  {
+    id: 'dancer-stage',
+    title: 'Stage Dancer Silhouette',
+    category: 'Dance / Movement',
+    duration: '6.0s',
+    fps: 24,
+    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4',
+    thumbnail: 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=400&q=80',
+    description: 'Graceful human movement with fine hand and hair contours for organic rotoscoping.',
+    initialPrompt: 'Dancer performing on stage',
+  },
+  {
+    id: 'car-drift',
+    title: 'Sports Car on Open Road',
+    category: 'Vehicles / Hard Surface',
+    duration: '5.0s',
+    fps: 30,
+    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4',
+    thumbnail: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400&q=80',
+    description: 'Hard surface vehicle body with sharp geometric lines and smooth bezier corners.',
+    initialPrompt: 'Sports car moving on highway',
+  },
+  {
+    id: 'nature-wildlife',
+    title: 'Wildlife Subject Isolation',
+    category: 'Nature / Organic',
+    duration: '7.0s',
+    fps: 24,
+    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4',
+    thumbnail: 'https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=400&q=80',
+    description: 'Complex organic shapes, ideal for testing feathering, choke, and soft edge mattes.',
+    initialPrompt: 'Animal wildlife subject in nature',
+  },
+];

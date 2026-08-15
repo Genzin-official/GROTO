@@ -1,0 +1,6 @@
+{
+  "name": "ResolveMask - Magic Rotoscope Studio",
+  "description": "Professional rotoscoping and AI Magic Mask workstation for DaVinci Resolve Free and Studio. Features bezier splines, smart magnetic brush, keyframe tracking, matte refinement, and direct Fusion node/matte sequence export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
